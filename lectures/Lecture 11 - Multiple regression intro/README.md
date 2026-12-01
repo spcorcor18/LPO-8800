@@ -35,7 +35,7 @@
 
 Agresti chapters 10-11
 
-Gershenson, S. and S. B. Holt (2015). Gender Gaps in High School Students' Homework Time. *Educational Researcher* 44(8): 432--441.
+Gershenson, S. and S. B. Holt (2015). Gender Gaps in High School Students' Homework Time. *Educational Researcher* 44(8): 432-441. Available [here](https://journals.sagepub.com/doi/full/10.3102/0013189X15616123)
 
 
 <!---
