@@ -3,7 +3,7 @@
 ## What you should know and be able to do:
 
 * Know for what purposes a *multiple regression* is useful.
-* 
+
 * Explain (intuitively) how OLS is used to calculate multiple regression intercept and slopes.
 
 * Interpret the least squares intercept and slopes from a multiple regression.
