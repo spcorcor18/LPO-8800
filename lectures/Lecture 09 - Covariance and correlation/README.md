@@ -1,6 +1,6 @@
 # Lecture 9: Covariance and correlation
 
-## Topics covered:
+## What you should know and be able to do:
 
 * Review how the *expected value* and *variance* are defined for discrete and continuous probability distributions.
 
@@ -12,7 +12,7 @@
 
 * What is meant by a *linear correlation*? A *nonlinear correlation* (or association)? Zero correlation?
 
-* Be able to find/calculate the Pearson correlation and covariance in Stata, given relevant data (using `corr` or `pwcorr`). What is the difference between *listwise* and *pairwise* deletion? 
+* Be able to find/calculate the Pearson correlation and covariance in Stata, given relevant data (using `corr` or `pwcorr`). What is the difference between *listwise* and *pairwise* deletion (relevant for which Stata command you use)? 
 
 * Know how to *interpret* the correlation coefficient, from statistical output.
 
@@ -22,11 +22,9 @@
 
 * Know how the *Spearman rank correlation coefficient* is calculated in Stata, and how to interpret it. For what kinds of variables is the Spearman correlation appropriate?
 
-* How is the *point biserial correlation coefficient* calculated?  How is the computation of the point biserial easier than calculating the usual Pearson correlation coefficient?  For what kinds of variables is the point biserial correlation coefficient appropriate? Be prepared to calculate the point biserial correlation coefficient, given relevant data.
+* Know how to conduct a hypothesis test about the correlation coefficient in Stata. What is the test statistic and what is its sampling distribution? What assumptions are necessary for this significance test?
 
-* For what kinds of variables is the *Phi coefficient* appropriate? (Don’t worry about calculating this one, and bear in mind that Stata uses the same command regardless of whether you’re looking for the traditional Pearson correlation, the point biserial correlation, or Phi coefficient).
-
-* Know how to conduct a hypothesis test about the correlation coefficient in Stata. What is the test statistic and what is its sampling distribution?
+* Know how to conduct a *Chi-squared test of independence* for two categorical variables. What is the degrees of freedom used in this test? What assumptions are relied upon for this test? 
 
 ## Stata commands:
 
@@ -69,6 +67,10 @@ Simulate draws from a bivariate normal distribution. Here the means of *y* and *
 `matrix C = (1 0.5 \ 0.5 1)`
 
 `drawnorm x y, n(100) corr(C)`
+
+Chi-squared test for independence of two categorical variables *y* and *x*:
+
+`tabulate y x, chi2`
 
 ## Other resources:
 
