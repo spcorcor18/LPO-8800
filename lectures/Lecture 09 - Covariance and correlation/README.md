@@ -76,11 +76,11 @@ Chi-squared test for independence of two categorical variables *y* and *x*:
 
 Agresti chapters 8-9
 
+Cox, N. J. (2008). Speaking Stata: Correlation with Confidence, or Fisher's z revisited. *The Stata Journal* 8(3): 413-439. https://journals.sagepub.com/doi/10.1177/1536867X0800800307
+
 [Web app scatterplots and correlation](https://istats.shinyapps.io/Association_Quantitative/)
 
 [Guess the correlation](https://istats.shinyapps.io/guesscorr/)
-
-[Cox (2008)](https://journals.sagepub.com/doi/10.1177/1536867X0800800307)
 
 <!---
 * x&#772; for x-bar
