@@ -1,26 +1,28 @@
 # Lecture 8: Hypothesis testing--two groups
 
-## Topics covered:
-
-* Why does it make sense to call a hypothesis test for the difference in two population means a *bivariate* analysis?
+## What you should know and be able to do:
 
 * If using two sample means in a hypothesis test comparing two population means, why is it important to know how the samples were drawn (that is, whether *independent* or *dependent* samples)? What is the difference between these two types of samples? Given some examples, be able to classify samples as independent or dependent.
 
 * How are the null and alternative hypotheses in a test comparing two population means typically written down? For the independent samples t-test comparing two population means, what is the usual null hypothesis (H<sub>0</sub>)?
 
-* Assuming independent samples, what is the *standard error* for a *difference in means*?
+* Assuming independent samples, what is the *standard error* for a *difference in means*? How is the standard error calculation different if equal population variances is assumed?
 
 * What is the *t statistic* for an independent samples test for the difference in two population means? What assumptions must hold for this statistic to follow a "*t*" distribution? What are its degrees of freedom, assuming equal population variances? What degrees of freedom is used if we cannot assume equal variances?
 
-* Given two sample means and sample standard deviations from independently drawn random samples (and the sample sizes), be able to construct a (1 – α)% confidence interval for the true difference in population means.
+* Given two sample means and sample standard deviations from independently drawn random samples (and the sample sizes), be able to conduct a significance test for a null hypothesis (find the *t*-statistic, *p*-value, and draw a conclusion). 
+
+* Given two sample means and sample standard deviations from independently drawn random samples (and the sample sizes), be able to construct and interpret a (1 – α)% confidence interval for the true difference in population means.
 
 * How is the *t* statistic calculated for an independent samples test for the difference in two population *proportions*? How is the standard error calculated (the denominator in the t-statistic)?
 
-* Given appropriate data, know how to use Stata to conduct an independent samples t-test and construct a confidence interval for the difference in means. Be able to do the same for a test for difference in proportions.
+* Given appropriate data, know how to use Stata to conduct an independent samples *t*-test and construct a confidence interval for the difference in means. Be able to do the same for a test for difference in proportions.
 
-* What is the *t* statistic used in a test for a difference in two means, drawn from *paired* samples? Given appropriate data, know how to use Stata to conduct a paired samples t-test.
+* What *t* statistic is used in a test for a difference in two means drawn from *paired* samples? Given appropriate data, know how to use Stata to conduct a paired samples *t*-test.
 
 * Know how to use Stata to compute the *power* of a independent samples test for the difference in means.
+
+* Know how to calculate an *effect size* for a difference in two means and assess its practical significance (see also Lecture 7).
 
 ## Stata commands for *t*-tests:
 
