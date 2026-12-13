@@ -48,7 +48,7 @@ Glennerster, R. & Takavarasha, K. (2013). "Statistical Power" in *Running Random
 
 <ins>Power applets and calculators</ins>
 
-Power applet 1: http://digitalfirst.bfwpub.com/stats_applet/stats_applet_9_power.html
+Power applet 1: https://stapplet.com/power.html
 
 Power applet 2 (nicer): https://istats.shinyapps.io/power/
 
