@@ -52,7 +52,7 @@ Power applet 1: https://stapplet.com/power.html
 
 Power applet 2 (nicer): https://istats.shinyapps.io/power/
 
-Power applet 3 (another one): https://rpsychologist.com/d3/nhst/
+Power applet 3 (another one): https://rpsychologist.com/d3/NHST/
 
 GPower free power software for Mac and Windows: https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower
 
